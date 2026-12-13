@@ -63,3 +63,16 @@ These are audience hypotheses, not verified campaign targeting settings.
 
 ### Note
 A previous third headline suggestion, "Discover Your Personal Patterns", was 31 characters and is excluded from the 30-character headline set. Shorten it or use it as description copy.
+
+
+## Claims review
+
+| Claim used in copy | State | Evidence / scope | Publication treatment |
+|---|---|---|---|
+| Tarosyn offers personalized tarot readings | VERIFIED_INTERNAL | Groas Tarosyn brand profile retrieved 12 December 2026; product offer and positioning record | May be used; recheck the live landing page before launch |
+| Readings can use birth-chart context, past cards and saved reflections | VERIFIED_INTERNAL | Groas Tarosyn brand profile retrieved 12 December 2026; feature and differentiator fields | May be used; verify current production implementation before launch |
+| A private vault saves cards and reflections | VERIFIED_INTERNAL | Groas Tarosyn brand profile retrieved 12 December 2026; key features and solution fields | Scope privacy language to vault and optional sharing; do not imply no third-party processing |
+| Start free; no payment card required | VERIFIED_INTERNAL | Groas offer description and brand guidelines retrieved 12 December 2026 | Verify live checkout and landing-page wording before publication |
+| Eight selectable mystic guides | VERIFIED_INTERNAL | Groas offer and brand profile retrieved 12 December 2026 | May be used only while current guide count remains eight |
+
+**Gate:** Draft only. Internal brand-profile evidence is not a substitute for a live product/checkout check. Do not upload or activate until destination, feature availability, privacy wording, and free-entry terms are verified against the live experience.
