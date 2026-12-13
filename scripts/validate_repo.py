@@ -24,7 +24,9 @@ for path in markdown_files:
     if not content.strip():
         errors.append(f"{rel}: empty Markdown file")
     if rel.startswith("campaigns/"):
-        if not re.search(r"(?im)^\*\*Status:\*\*|^Status:", content):
+        status_match = re.search(r"(?im)^\*\*Status:\*\*\s*(.+)$|^Status:\s*(.+)$", content)
+        status = next((x for x in status_match.groups() if x), "").strip().lower() if status_match else ""
+        if not status:
             errors.append(f"{rel}: campaign document must state its status")
         if not re.search(r"(?im)^## Claims review\s*$", content):
             errors.append(f"{rel}: campaign document must include a Claims review section")
@@ -46,6 +48,8 @@ for path in markdown_files:
                     errors.append(f"{rel}: unsupported claim state {state!r}")
                 if len(evidence) < 12:
                     errors.append(f"{rel}: claim lacks meaningful evidence reference: {cells[0]}")
+                if any(term in status for term in ("approved", "live", "published", "active")) and state in {"NOT_VERIFIED", "RESTRICTED"}:
+                    errors.append(f"{rel}: cannot be approved/live while claim is {state}: {cells[0]}")
 
     secret_patterns = {
         "private key": r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----",
